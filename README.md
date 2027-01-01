@@ -2,9 +2,9 @@
 
 😀 I am always easy to die fine time, but we need not regret, although we can't obstruct time of passage, we can keep this happiness. 
  
-⏳ **2026** |▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▁| **2027** [99.97 %] <!-- https://github.com/liununu/liununu -->
+⏳ **2027** |▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁| **2028** [0.25 %] <!-- https://github.com/liununu/liununu -->
 
-> ⏰ Updated on Fri Jan 01 2027 05:41:37 GMT+0000 (Coordinated Universal Time)
+> ⏰ Updated on Sat Jan 02 2027 05:56:21 GMT+0000 (Coordinated Universal Time)
 
 ## Sogrey
 
